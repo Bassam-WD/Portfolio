@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets)
+.env
+
+# Runtime uploads (keep the folder only)
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
