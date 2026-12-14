@@ -13,7 +13,7 @@ export const routes: Routes = [
     path: '',
     component: Public,
     children: [
-      { path: '', redirectTo: 'Home', pathMatch: 'full' },
+      { path: '', redirectTo: 'home', pathMatch: 'full' },
       { path: 'home', component: Home },
       { path: 'projects', component: Projects },
       { path: 'contact', component: Contact },
